@@ -1,0 +1,1 @@
+Este repositorio va a ser de uso personal para ir agregando conocimientos o nuevos temas que vaya aprendiendo.
