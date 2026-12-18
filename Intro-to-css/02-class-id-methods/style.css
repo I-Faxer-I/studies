@@ -1,0 +1,15 @@
+.odds{
+    background-color: lightpink;
+    font-family: Verdana,"DejaVu Sans",sans-serif;
+}
+.adjuste{
+    font-size: 24px;
+}
+#one{
+    color: blue;
+    font-size: 36px;
+}
+#two{
+    background-color: lightgreen;
+    font-weight: bold;
+}
